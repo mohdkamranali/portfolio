@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kamran - Transition Manager & Implementation Consultant specializing in customer success, project management, and knowledge management solutions.">
+    <meta name="keywords" content="transition management, implementation consultant, customer success, project management, notion, knowledge management">
+    <meta name="author" content="Kamran">
+    <meta property="og:title" content="Kamran - Transition Manager & Implementation Consultant">
+    <meta property="og:description" content="Professional portfolio showcasing expertise in transition management, customer success, and innovative technology solutions.">
+    <meta property="og:type" content="website">
+    <title>Kamran - Transition Manager & Implementation Consultant</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#2563eb',
+                        'secondary': '#64748b',
+                        'accent': '#0ea5e9',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-md z-50 border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-xl font-bold text-primary">Kamran</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-600 hover:text-primary transition-colors">Home</a>
+                    <a href="#about" class="nav-link text-gray-600 hover:text-primary transition-colors">About</a>
+                    <a href="#experience" class="nav-link text-gray-600 hover:text-primary transition-colors">Experience</a>
+                    <a href="#skills" class="nav-link text-gray-600 hover:text-primary transition-colors">Skills</a>
+                    <a href="#projects" class="nav-link text-gray-600 hover:text-primary transition-colors">Projects</a>
+                    <a href="#contact" class="nav-link text-gray-600 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-600 hover:text-primary">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#home" class="block py-2 text-gray-600 hover:text-primary transition-colors">Home</a>
+                <a href="#about" class="block py-2 text-gray-600 hover:text-primary transition-colors">About</a>
+                <a href="#experience" class="block py-2 text-gray-600 hover:text-primary transition-colors">Experience</a>
+                <a href="#skills" class="block py-2 text-gray-600 hover:text-primary transition-colors">Skills</a>
+                <a href="#projects" class="block py-2 text-gray-600 hover:text-primary transition-colors">Projects</a>
+                <a href="#contact" class="block py-2 text-gray-600 hover:text-primary transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100 pt-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="animate-fade-in">
+                <div class="w-32 h-32 mx-auto mb-8 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center text-white text-4xl font-bold">
+                    K
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-4">
+                    Hi, I'm <span class="text-primary">Kamran</span>
+                </h1>
+                <h2 class="text-xl md:text-2xl text-secondary mb-6">
+                    Transition Manager & Implementation Consultant
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+                    Transforming business processes through strategic transition management, 
+                    customer success excellence, and innovative technology solutions.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                        Get In Touch
+                    </a>
+                    <a href="#about" class="border border-primary text-primary px-8 py-3 rounded-lg hover:bg-primary hover:text-white transition-colors font-medium">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">About Me</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        As a dedicated Transition Manager and Implementation Consultant, I specialize in bridging the gap 
+                        between complex business requirements and seamless technological solutions. My expertise lies in 
+                        orchestrating smooth transitions that minimize disruption while maximizing efficiency.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        I'm passionate about leveraging technology for organizational excellence, with particular expertise 
+                        in Notion, knowledge management systems, and productivity optimization. My approach combines 
+                        strategic thinking with hands-on implementation to deliver measurable results.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Beyond my professional pursuits, I'm an avid traveler and nature enthusiast. I find inspiration 
+                        in mountains and hiking trails, and I'm deeply committed to sustainable living practices and 
+                        environmental consciousness. Reading and continuous learning fuel my curiosity about the world 
+                        and emerging technologies.
+                    </p>
+                </div>
+                <div class="space-y-4">
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="font-semibold text-gray-900 mb-3">Professional Focus</h3>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center">
+                                <i class="fas fa-arrow-right text-primary mr-3"></i>
+                                Transition Management Excellence
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-arrow-right text-primary mr-3"></i>
+                                Customer Success & Implementation
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-arrow-right text-primary mr-3"></i>
+                                Knowledge Management Systems
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="font-semibold text-gray-900 mb-3">Personal Interests</h3>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center">
+                                <i class="fas fa-mountain text-accent mr-3"></i>
+                                Hiking & Adventure Travel
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-leaf text-accent mr-3"></i>
+                                Sustainability & Eco-living
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-book text-accent mr-3"></i>
+                                Continuous Learning
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Professional Experience</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="space-y-8">
+                <!-- Symply Position -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Transition Specialist - Payroll</h3>
+                            <p class="text-primary font-medium">Symply</p>
+                        </div>
+                        <span class="text-gray-500 mt-2 md:mt-0">June 2024 - Present</span>
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-600">
+                            Leading comprehensive payroll system transitions for enterprise clients, ensuring seamless 
+                            migration from legacy systems to modern solutions.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1 ml-4">
+                            <li>Orchestrate end-to-end payroll system implementations for Fortune 500 companies</li>
+                            <li>Develop and execute transition strategies that minimize business disruption</li>
+                            <li>Collaborate with cross-functional teams to ensure data integrity and compliance</li>
+                            <li>Provide comprehensive training and support to client teams</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Fairmart Position -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Customer Success Associate</h3>
+                            <p class="text-primary font-medium">Fairmart Technologies</p>
+                        </div>
+                        <span class="text-gray-500 mt-2 md:mt-0">October 2022 - Present</span>
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-600">
+                            Driving customer success initiatives and managing strategic client relationships to ensure 
+                            optimal product adoption and satisfaction.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1 ml-4">
+                            <li>Manage comprehensive onboarding processes for new enterprise clients</li>
+                            <li>Conduct product training sessions and develop educational resources</li>
+                            <li>Analyze customer usage patterns to identify optimization opportunities</li>
+                            <li>Collaborate with product teams to translate customer feedback into feature improvements</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="bg-gradient-to-r from-primary to-accent p-8 rounded-lg text-white">
+                    <i class="fas fa-graduation-cap text-4xl mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Master of Business Administration</h3>
+                    <p class="text-lg opacity-90">MBA Graduate</p>
+                    <p class="mt-4 opacity-80">
+                        Advanced business education with focus on strategic management, 
+                        organizational behavior, and technology integration.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Skills & Expertise</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="text-primary text-3xl mb-4">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Transition Management</h3>
+                    <p class="text-gray-600">
+                        Expert in managing complex organizational transitions, system migrations, 
+                        and process optimization initiatives.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="text-primary text-3xl mb-4">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Customer Success</h3>
+                    <p class="text-gray-600">
+                        Specialized in building lasting client relationships, driving adoption, 
+                        and ensuring customer satisfaction and retention.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="text-primary text-3xl mb-4">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Project Management</h3>
+                    <p class="text-gray-600">
+                        Proficient in agile methodologies, resource planning, and cross-functional 
+                        team coordination for successful project delivery.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="text-primary text-3xl mb-4">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Knowledge Management</h3>
+                    <p class="text-gray-600">
+                        Advanced expertise in Notion, documentation systems, and creating 
+                        scalable knowledge repositories for organizations.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="text-primary text-3xl mb-4">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Productivity Tools</h3>
+                    <p class="text-gray-600">
+                        Mastery of productivity platforms and automation tools to streamline 
+                        workflows and enhance organizational efficiency.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="text-primary text-3xl mb-4">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Technology Integration</h3>
+                    <p class="text-gray-600">
+                        Understanding of software development lifecycle and product management 
+                        with ability to bridge technical and business requirements.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Featured Projects</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Cortexity AI Project -->
+                <div class="project-card bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-lg hover:shadow-xl transition-all duration-300">
+                    <div class="text-primary text-4xl mb-6">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Cortexity AI</h3>
+                    <p class="text-gray-600 mb-6">
+                        Revolutionary Knowledge Management SaaS platform that leverages AI to transform 
+                        how organizations capture, organize, and utilize institutional knowledge.
+                    </p>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-accent mr-3"></i>
+                            AI-powered knowledge extraction and organization
+                        </div>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-accent mr-3"></i>
+                            Intelligent search and recommendation systems
+                        </div>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-accent mr-3"></i>
+                            Seamless integration with existing workflows
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">AI/ML</span>
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">SaaS</span>
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">Knowledge Management</span>
+                    </div>
+                </div>
+
+                <!-- Personal Projects -->
+                <div class="project-card bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-lg hover:shadow-xl transition-all duration-300">
+                    <div class="text-accent text-4xl mb-6">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Sustainability Initiatives</h3>
+                    <p class="text-gray-600 mb-6">
+                        Personal research and implementation projects focused on sustainable living practices, 
+                        alternative economic models, and environmental impact reduction strategies.
+                    </p>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-accent mr-3"></i>
+                            Sustainable living practice documentation
+                        </div>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-accent mr-3"></i>
+                            Anti-capitalist economics research
+                        </div>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-accent mr-3"></i>
+                            Environmental impact studies
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-sm">Sustainability</span>
+                        <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-sm">Research</span>
+                        <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-sm">Environmental</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Interests & Hobbies</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Travel & Exploration</h3>
+                    <p class="text-gray-600 text-sm">
+                        Passionate about discovering new cultures, both internationally and domestically, 
+                        with a focus on authentic local experiences.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-teal-600 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+                        <i class="fas fa-hiking"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Hiking & Adventure</h3>
+                    <p class="text-gray-600 text-sm">
+                        Find peace and inspiration in mountain trails and challenging outdoor adventures 
+                        that push physical and mental boundaries.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-gradient-to-br from-emerald-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Sustainable Living</h3>
+                    <p class="text-gray-600 text-sm">
+                        Committed to eco-friendly practices and exploring sustainable alternatives 
+                        that reduce environmental impact.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-gradient-to-br from-orange-500 to-red-600 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Continuous Learning</h3>
+                    <p class="text-gray-600 text-sm">
+                        Avid reader with interests spanning technology, philosophy, environmental science, 
+                        and personal development.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Let's Connect</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Ready to discuss your next transition project or explore collaboration opportunities? 
+                    I'd love to hear from you.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center text-white">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-900">Email</h3>
+                            <p class="text-gray-600">kamran@example.com</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center text-white">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-900">LinkedIn</h3>
+                            <a href="https://linkedin.com/in/kamran" target="_blank" class="text-primary hover:text-blue-700 transition-colors">
+                                linkedin.com/in/kamran
+                            </a>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="font-semibold text-gray-900 mb-4">What I Can Help With</h3>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center">
+                                <i class="fas fa-arrow-right text-primary mr-3"></i>
+                                System transition planning and execution
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-arrow-right text-primary mr-3"></i>
+                                Customer success strategy development
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-arrow-right text-primary mr-3"></i>
+                                Knowledge management optimization
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-arrow-right text-primary mr-3"></i>
+                                Process improvement consulting
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                            <input type="text" id="name" name="name" required 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" name="email" required 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" required 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" required 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-colors resize-none"></textarea>
+                        </div>
+                        <button type="submit" 
+                            class="w-full bg-primary text-white py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-gray-400">
+                    © 2025 Kamran. All rights reserved. Built with passion for innovation and sustainability.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
