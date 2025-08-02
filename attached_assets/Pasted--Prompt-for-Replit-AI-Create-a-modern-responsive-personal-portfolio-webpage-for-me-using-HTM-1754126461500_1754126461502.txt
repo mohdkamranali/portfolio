@@ -1,0 +1,69 @@
+**Prompt for Replit AI:**
+
+Create a modern, responsive personal portfolio webpage for me using HTML, CSS (Tailwind CSS preferred), and optional JavaScript for interactive elements. The page should highlight my professional background, skills, projects, and personal interests.
+
+### Structure and Content:
+
+1. **Header:**
+
+   * My name (Kamran).
+   * My current role (Transition Manager & Implementation Consultant).
+   * Brief tagline or personal statement reflecting my professional identity.
+
+2. **About Me:**
+
+   * Concise, engaging summary highlighting:
+
+     * Transition management expertise.
+     * Interests in technology, organization, productivity (Notion, knowledge management).
+     * Passion for traveling, nature, mountains, hiking, and reading.
+
+3. **Professional Experience:**
+
+   * Symply (Transition Specialist - Payroll) - June 2024 to Present.
+   * Fairmart Technologies (Customer Success Associate) - October 2022 to Present.
+   * Key responsibilities and achievements for each role (implementation, onboarding, client management, product training).
+
+4. **Education:**
+
+   * MBA graduate.
+
+5. **Skills:**
+
+   * Transition Management
+   * Customer Success & Relationship Management
+   * Project Management
+   * Notion & Productivity Tools
+   * Knowledge Management
+   * Basic understanding of software and product development
+
+6. **Projects:**
+
+   * Cortexity AI (Knowledge Management SaaS Product).
+   * Personal projects involving sustainable living, anti-capitalist economics, and environmental studies.
+
+7. **Interests & Hobbies:**
+
+   * Travel (highlight international and domestic travels)
+   * Hiking and adventure
+   * Sustainability and eco-friendly practices
+   * Reading and continuous learning
+
+8. **Contact Section:**
+
+   * Email
+   * LinkedIn Profile link
+
+### UI/UX Requirements:
+
+* Clean, minimalist design.
+* Smooth scrolling navigation.
+* Responsive layout suitable for desktop, tablet, and mobile devices.
+* Interactive elements such as hover effects, subtle animations, or modals to enhance user engagement.
+
+### Tools & Frameworks:
+
+* Preferably use Tailwind CSS for styling.
+* Optional JavaScript for minor interactive enhancements.
+
+Ensure the webpage is optimized for SEO with basic meta tags and structured HTML semantics.
